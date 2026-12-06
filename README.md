@@ -30,6 +30,7 @@ My solutions to LeetCode problems in C++ and other languages.
 | [0846-hand-of-straights](https://github.com/Nihar101/leetcode-solutions/tree/master/0846-hand-of-straights) |
 | [0877-stone-game](https://github.com/Nihar101/leetcode-solutions/tree/master/0877-stone-game) |
 | [1019-next-greater-node-in-linked-list](https://github.com/Nihar101/leetcode-solutions/tree/master/1019-next-greater-node-in-linked-list) |
+| [1140-stone-game-ii](https://github.com/Nihar101/leetcode-solutions/tree/master/1140-stone-game-ii) |
 | [1465-maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts](https://github.com/Nihar101/leetcode-solutions/tree/master/1465-maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/Nihar101/leetcode-solutions/tree/master/1679-max-number-of-k-sum-pairs) |
 | [1695-maximum-erasure-value](https://github.com/Nihar101/leetcode-solutions/tree/master/1695-maximum-erasure-value) |
@@ -169,6 +170,7 @@ My solutions to LeetCode problems in C++ and other languages.
 ## Prefix Sum
 |  |
 | ------- |
+| [1140-stone-game-ii](https://github.com/Nihar101/leetcode-solutions/tree/master/1140-stone-game-ii) |
 | [1208-get-equal-substrings-within-budget](https://github.com/Nihar101/leetcode-solutions/tree/master/1208-get-equal-substrings-within-budget) |
 | [1371-find-the-longest-substring-containing-vowels-in-even-counts](https://github.com/Nihar101/leetcode-solutions/tree/master/1371-find-the-longest-substring-containing-vowels-in-even-counts) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/Nihar101/leetcode-solutions/tree/master/1838-frequency-of-the-most-frequent-element) |
@@ -334,6 +336,7 @@ My solutions to LeetCode problems in C++ and other languages.
 | [0300-longest-increasing-subsequence](https://github.com/Nihar101/leetcode-solutions/tree/master/0300-longest-increasing-subsequence) |
 | [0392-is-subsequence](https://github.com/Nihar101/leetcode-solutions/tree/master/0392-is-subsequence) |
 | [0877-stone-game](https://github.com/Nihar101/leetcode-solutions/tree/master/0877-stone-game) |
+| [1140-stone-game-ii](https://github.com/Nihar101/leetcode-solutions/tree/master/1140-stone-game-ii) |
 | [2054-two-best-non-overlapping-events](https://github.com/Nihar101/leetcode-solutions/tree/master/2054-two-best-non-overlapping-events) |
 | [3938-maximum-path-intersection-sum-in-a-grid](https://github.com/Nihar101/leetcode-solutions/tree/master/3938-maximum-path-intersection-sum-in-a-grid) |
 | [4040-minimum-operations-to-form-subset-sum-i](https://github.com/Nihar101/leetcode-solutions/tree/master/4040-minimum-operations-to-form-subset-sum-i) |
@@ -371,6 +374,7 @@ My solutions to LeetCode problems in C++ and other languages.
 |  |
 | ------- |
 | [0877-stone-game](https://github.com/Nihar101/leetcode-solutions/tree/master/0877-stone-game) |
+| [1140-stone-game-ii](https://github.com/Nihar101/leetcode-solutions/tree/master/1140-stone-game-ii) |
 | [3908-valid-digit-number](https://github.com/Nihar101/leetcode-solutions/tree/master/3908-valid-digit-number) |
 | [4034-minimum-bishop-moves-to-reach-target](https://github.com/Nihar101/leetcode-solutions/tree/master/4034-minimum-bishop-moves-to-reach-target) |
 | [4035-maximum-valid-split-positions-i](https://github.com/Nihar101/leetcode-solutions/tree/master/4035-maximum-valid-split-positions-i) |
@@ -416,12 +420,15 @@ My solutions to LeetCode problems in C++ and other languages.
 |  |
 | ------- |
 | [0877-stone-game](https://github.com/Nihar101/leetcode-solutions/tree/master/0877-stone-game) |
+| [1140-stone-game-ii](https://github.com/Nihar101/leetcode-solutions/tree/master/1140-stone-game-ii) |
 ## Game Theory
 |  |
 | ------- |
 | [0877-stone-game](https://github.com/Nihar101/leetcode-solutions/tree/master/0877-stone-game) |
+| [1140-stone-game-ii](https://github.com/Nihar101/leetcode-solutions/tree/master/1140-stone-game-ii) |
 ## Zero-Sum Game
 |  |
 | ------- |
 | [0877-stone-game](https://github.com/Nihar101/leetcode-solutions/tree/master/0877-stone-game) |
+| [1140-stone-game-ii](https://github.com/Nihar101/leetcode-solutions/tree/master/1140-stone-game-ii) |
 <!---LeetCode Topics End-->

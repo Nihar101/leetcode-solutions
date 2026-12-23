@@ -126,6 +126,7 @@ My solutions to LeetCode problems in C++ and other languages.
 | [1838-frequency-of-the-most-frequent-element](https://github.com/Nihar101/leetcode-solutions/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [2054-two-best-non-overlapping-events](https://github.com/Nihar101/leetcode-solutions/tree/master/2054-two-best-non-overlapping-events) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/Nihar101/leetcode-solutions/tree/master/2300-successful-pairs-of-spells-and-potions) |
+| [2583-kth-largest-sum-in-a-binary-tree](https://github.com/Nihar101/leetcode-solutions/tree/master/2583-kth-largest-sum-in-a-binary-tree) |
 | [3913-sort-vowels-by-frequency](https://github.com/Nihar101/leetcode-solutions/tree/master/3913-sort-vowels-by-frequency) |
 | [4056-number-of-intersecting-interval-pairs-i](https://github.com/Nihar101/leetcode-solutions/tree/master/4056-number-of-intersecting-interval-pairs-i) |
 | [4057-number-of-intersecting-interval-pairs-ii](https://github.com/Nihar101/leetcode-solutions/tree/master/4057-number-of-intersecting-interval-pairs-ii) |
@@ -218,6 +219,7 @@ My solutions to LeetCode problems in C++ and other languages.
 | [1448-count-good-nodes-in-binary-tree](https://github.com/Nihar101/leetcode-solutions/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/Nihar101/leetcode-solutions/tree/master/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero) |
 | [1609-even-odd-tree](https://github.com/Nihar101/leetcode-solutions/tree/master/1609-even-odd-tree) |
+| [2583-kth-largest-sum-in-a-binary-tree](https://github.com/Nihar101/leetcode-solutions/tree/master/2583-kth-largest-sum-in-a-binary-tree) |
 ## Graph Theory
 |  |
 | ------- |
@@ -250,6 +252,7 @@ My solutions to LeetCode problems in C++ and other languages.
 | [1609-even-odd-tree](https://github.com/Nihar101/leetcode-solutions/tree/master/1609-even-odd-tree) |
 | [2236-root-equals-sum-of-children](https://github.com/Nihar101/leetcode-solutions/tree/master/2236-root-equals-sum-of-children) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Nihar101/leetcode-solutions/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
+| [2583-kth-largest-sum-in-a-binary-tree](https://github.com/Nihar101/leetcode-solutions/tree/master/2583-kth-largest-sum-in-a-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
@@ -272,6 +275,7 @@ My solutions to LeetCode problems in C++ and other languages.
 | [1609-even-odd-tree](https://github.com/Nihar101/leetcode-solutions/tree/master/1609-even-odd-tree) |
 | [2236-root-equals-sum-of-children](https://github.com/Nihar101/leetcode-solutions/tree/master/2236-root-equals-sum-of-children) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Nihar101/leetcode-solutions/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
+| [2583-kth-largest-sum-in-a-binary-tree](https://github.com/Nihar101/leetcode-solutions/tree/master/2583-kth-largest-sum-in-a-binary-tree) |
 ## Database
 |  |
 | ------- |

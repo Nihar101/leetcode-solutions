@@ -38,6 +38,7 @@ My solutions to LeetCode problems in C++ and other languages.
 | [1695-maximum-erasure-value](https://github.com/Nihar101/leetcode-solutions/tree/master/1695-maximum-erasure-value) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/Nihar101/leetcode-solutions/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [1962-remove-stones-to-minimize-the-total](https://github.com/Nihar101/leetcode-solutions/tree/master/1962-remove-stones-to-minimize-the-total) |
+| [2049-count-nodes-with-the-highest-score](https://github.com/Nihar101/leetcode-solutions/tree/master/2049-count-nodes-with-the-highest-score) |
 | [2054-two-best-non-overlapping-events](https://github.com/Nihar101/leetcode-solutions/tree/master/2054-two-best-non-overlapping-events) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/Nihar101/leetcode-solutions/tree/master/2300-successful-pairs-of-spells-and-potions) |
 | [2462-total-cost-to-hire-k-workers](https://github.com/Nihar101/leetcode-solutions/tree/master/2462-total-cost-to-hire-k-workers) |
@@ -203,6 +204,7 @@ My solutions to LeetCode problems in C++ and other languages.
 | [1448-count-good-nodes-in-binary-tree](https://github.com/Nihar101/leetcode-solutions/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/Nihar101/leetcode-solutions/tree/master/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero) |
 | [1530-number-of-good-leaf-nodes-pairs](https://github.com/Nihar101/leetcode-solutions/tree/master/1530-number-of-good-leaf-nodes-pairs) |
+| [2049-count-nodes-with-the-highest-score](https://github.com/Nihar101/leetcode-solutions/tree/master/2049-count-nodes-with-the-highest-score) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Nihar101/leetcode-solutions/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Breadth-First Search
 |  |
@@ -250,6 +252,7 @@ My solutions to LeetCode problems in C++ and other languages.
 | [1448-count-good-nodes-in-binary-tree](https://github.com/Nihar101/leetcode-solutions/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [1530-number-of-good-leaf-nodes-pairs](https://github.com/Nihar101/leetcode-solutions/tree/master/1530-number-of-good-leaf-nodes-pairs) |
 | [1609-even-odd-tree](https://github.com/Nihar101/leetcode-solutions/tree/master/1609-even-odd-tree) |
+| [2049-count-nodes-with-the-highest-score](https://github.com/Nihar101/leetcode-solutions/tree/master/2049-count-nodes-with-the-highest-score) |
 | [2236-root-equals-sum-of-children](https://github.com/Nihar101/leetcode-solutions/tree/master/2236-root-equals-sum-of-children) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Nihar101/leetcode-solutions/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [2583-kth-largest-sum-in-a-binary-tree](https://github.com/Nihar101/leetcode-solutions/tree/master/2583-kth-largest-sum-in-a-binary-tree) |
@@ -273,6 +276,7 @@ My solutions to LeetCode problems in C++ and other languages.
 | [1448-count-good-nodes-in-binary-tree](https://github.com/Nihar101/leetcode-solutions/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [1530-number-of-good-leaf-nodes-pairs](https://github.com/Nihar101/leetcode-solutions/tree/master/1530-number-of-good-leaf-nodes-pairs) |
 | [1609-even-odd-tree](https://github.com/Nihar101/leetcode-solutions/tree/master/1609-even-odd-tree) |
+| [2049-count-nodes-with-the-highest-score](https://github.com/Nihar101/leetcode-solutions/tree/master/2049-count-nodes-with-the-highest-score) |
 | [2236-root-equals-sum-of-children](https://github.com/Nihar101/leetcode-solutions/tree/master/2236-root-equals-sum-of-children) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Nihar101/leetcode-solutions/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [2583-kth-largest-sum-in-a-binary-tree](https://github.com/Nihar101/leetcode-solutions/tree/master/2583-kth-largest-sum-in-a-binary-tree) |
@@ -440,6 +444,7 @@ My solutions to LeetCode problems in C++ and other languages.
 | [0508-most-frequent-subtree-sum](https://github.com/Nihar101/leetcode-solutions/tree/master/0508-most-frequent-subtree-sum) |
 | [0563-binary-tree-tilt](https://github.com/Nihar101/leetcode-solutions/tree/master/0563-binary-tree-tilt) |
 | [1530-number-of-good-leaf-nodes-pairs](https://github.com/Nihar101/leetcode-solutions/tree/master/1530-number-of-good-leaf-nodes-pairs) |
+| [2049-count-nodes-with-the-highest-score](https://github.com/Nihar101/leetcode-solutions/tree/master/2049-count-nodes-with-the-highest-score) |
 ## Minimax
 |  |
 | ------- |

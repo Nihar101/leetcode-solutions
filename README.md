@@ -43,6 +43,7 @@ My solutions to LeetCode problems in C++ and other languages.
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/Nihar101/leetcode-solutions/tree/master/2300-successful-pairs-of-spells-and-potions) |
 | [2462-total-cost-to-hire-k-workers](https://github.com/Nihar101/leetcode-solutions/tree/master/2462-total-cost-to-hire-k-workers) |
 | [3424-minimum-cost-to-make-arrays-identical](https://github.com/Nihar101/leetcode-solutions/tree/master/3424-minimum-cost-to-make-arrays-identical) |
+| [3434-maximum-frequency-after-subarray-operation](https://github.com/Nihar101/leetcode-solutions/tree/master/3434-maximum-frequency-after-subarray-operation) |
 | [3909-compare-sums-of-bitonic-parts](https://github.com/Nihar101/leetcode-solutions/tree/master/3909-compare-sums-of-bitonic-parts) |
 | [3912-valid-elements-in-an-array](https://github.com/Nihar101/leetcode-solutions/tree/master/3912-valid-elements-in-an-array) |
 | [3914-minimum-operations-to-make-array-non-decreasing](https://github.com/Nihar101/leetcode-solutions/tree/master/3914-minimum-operations-to-make-array-non-decreasing) |
@@ -104,6 +105,7 @@ My solutions to LeetCode problems in C++ and other languages.
 | [1679-max-number-of-k-sum-pairs](https://github.com/Nihar101/leetcode-solutions/tree/master/1679-max-number-of-k-sum-pairs) |
 | [1695-maximum-erasure-value](https://github.com/Nihar101/leetcode-solutions/tree/master/1695-maximum-erasure-value) |
 | [2405-optimal-partition-of-string](https://github.com/Nihar101/leetcode-solutions/tree/master/2405-optimal-partition-of-string) |
+| [3434-maximum-frequency-after-subarray-operation](https://github.com/Nihar101/leetcode-solutions/tree/master/3434-maximum-frequency-after-subarray-operation) |
 | [3941-password-strength](https://github.com/Nihar101/leetcode-solutions/tree/master/3941-password-strength) |
 | [4038-count-integers-appearing-in-a-single-block](https://github.com/Nihar101/leetcode-solutions/tree/master/4038-count-integers-appearing-in-a-single-block) |
 | [4048-count-values-with-equally-spaced-occurrences-i](https://github.com/Nihar101/leetcode-solutions/tree/master/4048-count-values-with-equally-spaced-occurrences-i) |
@@ -161,6 +163,7 @@ My solutions to LeetCode problems in C++ and other languages.
 | [1962-remove-stones-to-minimize-the-total](https://github.com/Nihar101/leetcode-solutions/tree/master/1962-remove-stones-to-minimize-the-total) |
 | [2405-optimal-partition-of-string](https://github.com/Nihar101/leetcode-solutions/tree/master/2405-optimal-partition-of-string) |
 | [3424-minimum-cost-to-make-arrays-identical](https://github.com/Nihar101/leetcode-solutions/tree/master/3424-minimum-cost-to-make-arrays-identical) |
+| [3434-maximum-frequency-after-subarray-operation](https://github.com/Nihar101/leetcode-solutions/tree/master/3434-maximum-frequency-after-subarray-operation) |
 | [3914-minimum-operations-to-make-array-non-decreasing](https://github.com/Nihar101/leetcode-solutions/tree/master/3914-minimum-operations-to-make-array-non-decreasing) |
 | [3919-minimum-cost-to-move-between-indices](https://github.com/Nihar101/leetcode-solutions/tree/master/3919-minimum-cost-to-move-between-indices) |
 | [4036-lexicographically-largest-string-after-pair-transformations](https://github.com/Nihar101/leetcode-solutions/tree/master/4036-lexicographically-largest-string-after-pair-transformations) |
@@ -181,6 +184,7 @@ My solutions to LeetCode problems in C++ and other languages.
 | [1208-get-equal-substrings-within-budget](https://github.com/Nihar101/leetcode-solutions/tree/master/1208-get-equal-substrings-within-budget) |
 | [1371-find-the-longest-substring-containing-vowels-in-even-counts](https://github.com/Nihar101/leetcode-solutions/tree/master/1371-find-the-longest-substring-containing-vowels-in-even-counts) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/Nihar101/leetcode-solutions/tree/master/1838-frequency-of-the-most-frequent-element) |
+| [3434-maximum-frequency-after-subarray-operation](https://github.com/Nihar101/leetcode-solutions/tree/master/3434-maximum-frequency-after-subarray-operation) |
 | [3919-minimum-cost-to-move-between-indices](https://github.com/Nihar101/leetcode-solutions/tree/master/3919-minimum-cost-to-move-between-indices) |
 | [3938-maximum-path-intersection-sum-in-a-grid](https://github.com/Nihar101/leetcode-solutions/tree/master/3938-maximum-path-intersection-sum-in-a-grid) |
 | [4044-count-good-cyclic-rotations](https://github.com/Nihar101/leetcode-solutions/tree/master/4044-count-good-cyclic-rotations) |
@@ -365,6 +369,7 @@ My solutions to LeetCode problems in C++ and other languages.
 | [1510-stone-game-iv](https://github.com/Nihar101/leetcode-solutions/tree/master/1510-stone-game-iv) |
 | [1563-stone-game-v](https://github.com/Nihar101/leetcode-solutions/tree/master/1563-stone-game-v) |
 | [2054-two-best-non-overlapping-events](https://github.com/Nihar101/leetcode-solutions/tree/master/2054-two-best-non-overlapping-events) |
+| [3434-maximum-frequency-after-subarray-operation](https://github.com/Nihar101/leetcode-solutions/tree/master/3434-maximum-frequency-after-subarray-operation) |
 | [3938-maximum-path-intersection-sum-in-a-grid](https://github.com/Nihar101/leetcode-solutions/tree/master/3938-maximum-path-intersection-sum-in-a-grid) |
 | [4040-minimum-operations-to-form-subset-sum-i](https://github.com/Nihar101/leetcode-solutions/tree/master/4040-minimum-operations-to-form-subset-sum-i) |
 | [4050-minimum-days-to-score-exactly-n-points](https://github.com/Nihar101/leetcode-solutions/tree/master/4050-minimum-days-to-score-exactly-n-points) |
@@ -387,6 +392,7 @@ My solutions to LeetCode problems in C++ and other languages.
 ## Enumeration
 |  |
 | ------- |
+| [3434-maximum-frequency-after-subarray-operation](https://github.com/Nihar101/leetcode-solutions/tree/master/3434-maximum-frequency-after-subarray-operation) |
 | [3937-minimum-operations-to-make-array-modulo-alternating-i](https://github.com/Nihar101/leetcode-solutions/tree/master/3937-minimum-operations-to-make-array-modulo-alternating-i) |
 | [4035-maximum-valid-split-positions-i](https://github.com/Nihar101/leetcode-solutions/tree/master/4035-maximum-valid-split-positions-i) |
 | [4043-count-rotations-with-exactly-k-equal-adjacent-pairs](https://github.com/Nihar101/leetcode-solutions/tree/master/4043-count-rotations-with-exactly-k-equal-adjacent-pairs) |

@@ -44,6 +44,7 @@ My solutions to LeetCode problems in C++ and other languages.
 | [2462-total-cost-to-hire-k-workers](https://github.com/Nihar101/leetcode-solutions/tree/master/2462-total-cost-to-hire-k-workers) |
 | [3424-minimum-cost-to-make-arrays-identical](https://github.com/Nihar101/leetcode-solutions/tree/master/3424-minimum-cost-to-make-arrays-identical) |
 | [3434-maximum-frequency-after-subarray-operation](https://github.com/Nihar101/leetcode-solutions/tree/master/3434-maximum-frequency-after-subarray-operation) |
+| [3457-eat-pizzas](https://github.com/Nihar101/leetcode-solutions/tree/master/3457-eat-pizzas) |
 | [3909-compare-sums-of-bitonic-parts](https://github.com/Nihar101/leetcode-solutions/tree/master/3909-compare-sums-of-bitonic-parts) |
 | [3912-valid-elements-in-an-array](https://github.com/Nihar101/leetcode-solutions/tree/master/3912-valid-elements-in-an-array) |
 | [3914-minimum-operations-to-make-array-non-decreasing](https://github.com/Nihar101/leetcode-solutions/tree/master/3914-minimum-operations-to-make-array-non-decreasing) |
@@ -132,6 +133,7 @@ My solutions to LeetCode problems in C++ and other languages.
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/Nihar101/leetcode-solutions/tree/master/2300-successful-pairs-of-spells-and-potions) |
 | [2583-kth-largest-sum-in-a-binary-tree](https://github.com/Nihar101/leetcode-solutions/tree/master/2583-kth-largest-sum-in-a-binary-tree) |
 | [3424-minimum-cost-to-make-arrays-identical](https://github.com/Nihar101/leetcode-solutions/tree/master/3424-minimum-cost-to-make-arrays-identical) |
+| [3457-eat-pizzas](https://github.com/Nihar101/leetcode-solutions/tree/master/3457-eat-pizzas) |
 | [3913-sort-vowels-by-frequency](https://github.com/Nihar101/leetcode-solutions/tree/master/3913-sort-vowels-by-frequency) |
 | [4056-number-of-intersecting-interval-pairs-i](https://github.com/Nihar101/leetcode-solutions/tree/master/4056-number-of-intersecting-interval-pairs-i) |
 | [4057-number-of-intersecting-interval-pairs-ii](https://github.com/Nihar101/leetcode-solutions/tree/master/4057-number-of-intersecting-interval-pairs-ii) |
@@ -164,6 +166,7 @@ My solutions to LeetCode problems in C++ and other languages.
 | [2405-optimal-partition-of-string](https://github.com/Nihar101/leetcode-solutions/tree/master/2405-optimal-partition-of-string) |
 | [3424-minimum-cost-to-make-arrays-identical](https://github.com/Nihar101/leetcode-solutions/tree/master/3424-minimum-cost-to-make-arrays-identical) |
 | [3434-maximum-frequency-after-subarray-operation](https://github.com/Nihar101/leetcode-solutions/tree/master/3434-maximum-frequency-after-subarray-operation) |
+| [3457-eat-pizzas](https://github.com/Nihar101/leetcode-solutions/tree/master/3457-eat-pizzas) |
 | [3914-minimum-operations-to-make-array-non-decreasing](https://github.com/Nihar101/leetcode-solutions/tree/master/3914-minimum-operations-to-make-array-non-decreasing) |
 | [3919-minimum-cost-to-move-between-indices](https://github.com/Nihar101/leetcode-solutions/tree/master/3919-minimum-cost-to-move-between-indices) |
 | [4036-lexicographically-largest-string-after-pair-transformations](https://github.com/Nihar101/leetcode-solutions/tree/master/4036-lexicographically-largest-string-after-pair-transformations) |

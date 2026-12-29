@@ -152,6 +152,7 @@ My solutions to LeetCode problems in C++ and other languages.
 | [1371-find-the-longest-substring-containing-vowels-in-even-counts](https://github.com/Nihar101/leetcode-solutions/tree/master/1371-find-the-longest-substring-containing-vowels-in-even-counts) |
 | [2211-count-collisions-on-a-road](https://github.com/Nihar101/leetcode-solutions/tree/master/2211-count-collisions-on-a-road) |
 | [2405-optimal-partition-of-string](https://github.com/Nihar101/leetcode-solutions/tree/master/2405-optimal-partition-of-string) |
+| [3675-minimum-operations-to-transform-string](https://github.com/Nihar101/leetcode-solutions/tree/master/3675-minimum-operations-to-transform-string) |
 | [3913-sort-vowels-by-frequency](https://github.com/Nihar101/leetcode-solutions/tree/master/3913-sort-vowels-by-frequency) |
 | [3941-password-strength](https://github.com/Nihar101/leetcode-solutions/tree/master/3941-password-strength) |
 | [4036-lexicographically-largest-string-after-pair-transformations](https://github.com/Nihar101/leetcode-solutions/tree/master/4036-lexicographically-largest-string-after-pair-transformations) |
@@ -168,6 +169,7 @@ My solutions to LeetCode problems in C++ and other languages.
 | [3424-minimum-cost-to-make-arrays-identical](https://github.com/Nihar101/leetcode-solutions/tree/master/3424-minimum-cost-to-make-arrays-identical) |
 | [3434-maximum-frequency-after-subarray-operation](https://github.com/Nihar101/leetcode-solutions/tree/master/3434-maximum-frequency-after-subarray-operation) |
 | [3457-eat-pizzas](https://github.com/Nihar101/leetcode-solutions/tree/master/3457-eat-pizzas) |
+| [3675-minimum-operations-to-transform-string](https://github.com/Nihar101/leetcode-solutions/tree/master/3675-minimum-operations-to-transform-string) |
 | [3689-maximum-total-subarray-value-i](https://github.com/Nihar101/leetcode-solutions/tree/master/3689-maximum-total-subarray-value-i) |
 | [3914-minimum-operations-to-make-array-non-decreasing](https://github.com/Nihar101/leetcode-solutions/tree/master/3914-minimum-operations-to-make-array-non-decreasing) |
 | [3919-minimum-cost-to-move-between-indices](https://github.com/Nihar101/leetcode-solutions/tree/master/3919-minimum-cost-to-move-between-indices) |

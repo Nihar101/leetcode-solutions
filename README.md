@@ -45,6 +45,7 @@ My solutions to LeetCode problems in C++ and other languages.
 | [3424-minimum-cost-to-make-arrays-identical](https://github.com/Nihar101/leetcode-solutions/tree/master/3424-minimum-cost-to-make-arrays-identical) |
 | [3434-maximum-frequency-after-subarray-operation](https://github.com/Nihar101/leetcode-solutions/tree/master/3434-maximum-frequency-after-subarray-operation) |
 | [3457-eat-pizzas](https://github.com/Nihar101/leetcode-solutions/tree/master/3457-eat-pizzas) |
+| [3689-maximum-total-subarray-value-i](https://github.com/Nihar101/leetcode-solutions/tree/master/3689-maximum-total-subarray-value-i) |
 | [3909-compare-sums-of-bitonic-parts](https://github.com/Nihar101/leetcode-solutions/tree/master/3909-compare-sums-of-bitonic-parts) |
 | [3912-valid-elements-in-an-array](https://github.com/Nihar101/leetcode-solutions/tree/master/3912-valid-elements-in-an-array) |
 | [3914-minimum-operations-to-make-array-non-decreasing](https://github.com/Nihar101/leetcode-solutions/tree/master/3914-minimum-operations-to-make-array-non-decreasing) |
@@ -167,6 +168,7 @@ My solutions to LeetCode problems in C++ and other languages.
 | [3424-minimum-cost-to-make-arrays-identical](https://github.com/Nihar101/leetcode-solutions/tree/master/3424-minimum-cost-to-make-arrays-identical) |
 | [3434-maximum-frequency-after-subarray-operation](https://github.com/Nihar101/leetcode-solutions/tree/master/3434-maximum-frequency-after-subarray-operation) |
 | [3457-eat-pizzas](https://github.com/Nihar101/leetcode-solutions/tree/master/3457-eat-pizzas) |
+| [3689-maximum-total-subarray-value-i](https://github.com/Nihar101/leetcode-solutions/tree/master/3689-maximum-total-subarray-value-i) |
 | [3914-minimum-operations-to-make-array-non-decreasing](https://github.com/Nihar101/leetcode-solutions/tree/master/3914-minimum-operations-to-make-array-non-decreasing) |
 | [3919-minimum-cost-to-move-between-indices](https://github.com/Nihar101/leetcode-solutions/tree/master/3919-minimum-cost-to-move-between-indices) |
 | [4036-lexicographically-largest-string-after-pair-transformations](https://github.com/Nihar101/leetcode-solutions/tree/master/4036-lexicographically-largest-string-after-pair-transformations) |

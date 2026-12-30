@@ -171,6 +171,7 @@ My solutions to LeetCode problems in C++ and other languages.
 | [3457-eat-pizzas](https://github.com/Nihar101/leetcode-solutions/tree/master/3457-eat-pizzas) |
 | [3675-minimum-operations-to-transform-string](https://github.com/Nihar101/leetcode-solutions/tree/master/3675-minimum-operations-to-transform-string) |
 | [3689-maximum-total-subarray-value-i](https://github.com/Nihar101/leetcode-solutions/tree/master/3689-maximum-total-subarray-value-i) |
+| [3789-minimum-cost-to-acquire-required-items](https://github.com/Nihar101/leetcode-solutions/tree/master/3789-minimum-cost-to-acquire-required-items) |
 | [3914-minimum-operations-to-make-array-non-decreasing](https://github.com/Nihar101/leetcode-solutions/tree/master/3914-minimum-operations-to-make-array-non-decreasing) |
 | [3919-minimum-cost-to-move-between-indices](https://github.com/Nihar101/leetcode-solutions/tree/master/3919-minimum-cost-to-move-between-indices) |
 | [4036-lexicographically-largest-string-after-pair-transformations](https://github.com/Nihar101/leetcode-solutions/tree/master/4036-lexicographically-largest-string-after-pair-transformations) |
@@ -418,6 +419,7 @@ My solutions to LeetCode problems in C++ and other languages.
 | [1406-stone-game-iii](https://github.com/Nihar101/leetcode-solutions/tree/master/1406-stone-game-iii) |
 | [1510-stone-game-iv](https://github.com/Nihar101/leetcode-solutions/tree/master/1510-stone-game-iv) |
 | [1563-stone-game-v](https://github.com/Nihar101/leetcode-solutions/tree/master/1563-stone-game-v) |
+| [3789-minimum-cost-to-acquire-required-items](https://github.com/Nihar101/leetcode-solutions/tree/master/3789-minimum-cost-to-acquire-required-items) |
 | [3908-valid-digit-number](https://github.com/Nihar101/leetcode-solutions/tree/master/3908-valid-digit-number) |
 | [4034-minimum-bishop-moves-to-reach-target](https://github.com/Nihar101/leetcode-solutions/tree/master/4034-minimum-bishop-moves-to-reach-target) |
 | [4035-maximum-valid-split-positions-i](https://github.com/Nihar101/leetcode-solutions/tree/master/4035-maximum-valid-split-positions-i) |

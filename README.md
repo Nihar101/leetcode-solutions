@@ -46,6 +46,7 @@ My solutions to LeetCode problems in C++ and other languages.
 | [3434-maximum-frequency-after-subarray-operation](https://github.com/Nihar101/leetcode-solutions/tree/master/3434-maximum-frequency-after-subarray-operation) |
 | [3457-eat-pizzas](https://github.com/Nihar101/leetcode-solutions/tree/master/3457-eat-pizzas) |
 | [3689-maximum-total-subarray-value-i](https://github.com/Nihar101/leetcode-solutions/tree/master/3689-maximum-total-subarray-value-i) |
+| [3810-minimum-operations-to-reach-target-array](https://github.com/Nihar101/leetcode-solutions/tree/master/3810-minimum-operations-to-reach-target-array) |
 | [3909-compare-sums-of-bitonic-parts](https://github.com/Nihar101/leetcode-solutions/tree/master/3909-compare-sums-of-bitonic-parts) |
 | [3912-valid-elements-in-an-array](https://github.com/Nihar101/leetcode-solutions/tree/master/3912-valid-elements-in-an-array) |
 | [3914-minimum-operations-to-make-array-non-decreasing](https://github.com/Nihar101/leetcode-solutions/tree/master/3914-minimum-operations-to-make-array-non-decreasing) |
@@ -108,6 +109,7 @@ My solutions to LeetCode problems in C++ and other languages.
 | [1695-maximum-erasure-value](https://github.com/Nihar101/leetcode-solutions/tree/master/1695-maximum-erasure-value) |
 | [2405-optimal-partition-of-string](https://github.com/Nihar101/leetcode-solutions/tree/master/2405-optimal-partition-of-string) |
 | [3434-maximum-frequency-after-subarray-operation](https://github.com/Nihar101/leetcode-solutions/tree/master/3434-maximum-frequency-after-subarray-operation) |
+| [3810-minimum-operations-to-reach-target-array](https://github.com/Nihar101/leetcode-solutions/tree/master/3810-minimum-operations-to-reach-target-array) |
 | [3941-password-strength](https://github.com/Nihar101/leetcode-solutions/tree/master/3941-password-strength) |
 | [4038-count-integers-appearing-in-a-single-block](https://github.com/Nihar101/leetcode-solutions/tree/master/4038-count-integers-appearing-in-a-single-block) |
 | [4048-count-values-with-equally-spaced-occurrences-i](https://github.com/Nihar101/leetcode-solutions/tree/master/4048-count-values-with-equally-spaced-occurrences-i) |
@@ -172,6 +174,7 @@ My solutions to LeetCode problems in C++ and other languages.
 | [3675-minimum-operations-to-transform-string](https://github.com/Nihar101/leetcode-solutions/tree/master/3675-minimum-operations-to-transform-string) |
 | [3689-maximum-total-subarray-value-i](https://github.com/Nihar101/leetcode-solutions/tree/master/3689-maximum-total-subarray-value-i) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/Nihar101/leetcode-solutions/tree/master/3789-minimum-cost-to-acquire-required-items) |
+| [3810-minimum-operations-to-reach-target-array](https://github.com/Nihar101/leetcode-solutions/tree/master/3810-minimum-operations-to-reach-target-array) |
 | [3914-minimum-operations-to-make-array-non-decreasing](https://github.com/Nihar101/leetcode-solutions/tree/master/3914-minimum-operations-to-make-array-non-decreasing) |
 | [3919-minimum-cost-to-move-between-indices](https://github.com/Nihar101/leetcode-solutions/tree/master/3919-minimum-cost-to-move-between-indices) |
 | [4036-lexicographically-largest-string-after-pair-transformations](https://github.com/Nihar101/leetcode-solutions/tree/master/4036-lexicographically-largest-string-after-pair-transformations) |
